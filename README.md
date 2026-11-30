@@ -61,6 +61,7 @@
 
 - [ElevenLabs](https://nav.jiamingai.cn/tool/elevenlabs) — 高自然度 AI 语音合成与音色克隆。`免费+订阅`
 - [Suno](https://nav.jiamingai.cn/tool/suno) — AI 文生歌曲，含人声与伴奏。`免费+订阅`
+- [气泡AI音乐工作台](https://music.qipaoai.com) — 国内直连一站式 AI 写歌、中文多音字预检、人声伴奏分离与去铁皮音母带工作台。`免费+按次`
 
 ## AI 写作
 
