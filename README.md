@@ -43,6 +43,7 @@
 - [OpenAI Platform](https://nav.jiamingai.cn/tool/openai-platform) — OpenAI 官方 API 平台。`付费`
 - [LangSmith](https://nav.jiamingai.cn/tool/langsmith) — LangChain 出品的 LLM 应用监控。`免费+订阅`
 - [百度智能云千帆](https://nav.jiamingai.cn/tool/wenxin-baige) — 百度大模型一站式开发平台。`付费`
+- [PingCode AI](https://pingcode.ai/) — 为开发者提供 Claude、GPT、Gemini、Grok、DeepSeek、Kimi、Z.ai 等模型的统一 API 接入，支持 Claude Code、Codex 等 AI 编程工具和用量管理。按量付费，体验额度与条件以官网为准。`付费`
 
 ## AI 绘图 / 设计
 
