@@ -43,6 +43,7 @@
 - [OpenAI Platform](https://nav.jiamingai.cn/tool/openai-platform) — OpenAI 官方 API 平台。`付费`
 - [LangSmith](https://nav.jiamingai.cn/tool/langsmith) — LangChain 出品的 LLM 应用监控。`免费+订阅`
 - [百度智能云千帆](https://nav.jiamingai.cn/tool/wenxin-baige) — 百度大模型一站式开发平台。`付费`
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — 开源自托管 AI API 网关 / Token 中转站系统，兼容 OpenAI 与 Anthropic，多上游密钥池故障转移，按倍率计费。`免费`
 
 ## AI 绘图 / 设计
 
