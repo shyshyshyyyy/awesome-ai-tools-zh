@@ -51,6 +51,7 @@
 - [Tiamat](https://nav.jiamingai.cn/tool/tiamat) — 国产 AI 绘画工具。`免费+订阅`
 - [Canva](https://nav.jiamingai.cn/tool/canva) — 在线设计工具，已深度集成 AI。`免费+订阅`
 - [即时设计](https://nav.jiamingai.cn/tool/ipic) — 国产协作设计工具，已接入 AI。`免费+订阅`
+- [漫页AI](https://manye.cc) — 在线小说转漫画工作台，提供 366 款原创漫画画风、角色定妆锁定、8 字段分镜与单页重绘，支持 ZIP/长图导出与免登录免费教程及 MIT 开源分镜工具包。`免费体验 / 开源免费指南`
 
 ## AI 视频
 
