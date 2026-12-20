@@ -28,6 +28,7 @@
 - [Yi 大模型](https://nav.jiamingai.cn/tool/yi-large) — 零一万物（李开复团队）的大模型。`免费+订阅`
 - [海螺 AI](https://nav.jiamingai.cn/tool/minimax-chat) — MiniMax 出品的 AI 助手。`免费`
 - [Meta AI](https://nav.jiamingai.cn/tool/ai-meta) — Meta 推出的 Llama 模型对话。`免费`
+- [ReMynd](https://remyndai.com) — macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## AI 搜索
 
