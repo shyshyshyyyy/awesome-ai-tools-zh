@@ -51,6 +51,7 @@
 - [Tiamat](https://nav.jiamingai.cn/tool/tiamat) — 国产 AI 绘画工具。`免费+订阅`
 - [Canva](https://nav.jiamingai.cn/tool/canva) — 在线设计工具，已深度集成 AI。`免费+订阅`
 - [即时设计](https://nav.jiamingai.cn/tool/ipic) — 国产协作设计工具，已接入 AI。`免费+订阅`
+- [Ace Data Cloud Studio](https://studio.acedata.cloud/) — 用产品照生成菜单海报初稿，支持把创作入口放到品牌工作台供客户试用。`按量计费`
 
 ## AI 视频
 
