@@ -75,6 +75,7 @@
 - [Sider](https://nav.aijiaming.cn/tool/sider) — AI 浏览器侧边栏助手。`免费+订阅`
 - [Dust](https://nav.aijiaming.cn/tool/dust) — 企业级 AI 助手与知识库。`免费+订阅`
 - [101.ai](https://nav.aijiaming.cn/tool/ai-101) — AI 应用开发平台。`免费+订阅`
+- [高斯课堂（ai-teacher.me）](https://ai-teacher.me/) — 面向初中数学与几何的 AI 一对一拍照讲题与动态几何课堂，语音、板书和图形同步，支持追问（免登录可试听 3 节）。`免费+订阅`
 
 ---
 
