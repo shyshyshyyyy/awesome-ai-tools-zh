@@ -28,6 +28,7 @@
 - [Yi 大模型](https://nav.aijiaming.cn/tool/yi-large) — 零一万物（李开复团队）的大模型。`免费+订阅`
 - [海螺 AI](https://nav.aijiaming.cn/tool/minimax-chat) — MiniMax 出品的 AI 助手。`免费`
 - [Meta AI](https://nav.aijiaming.cn/tool/ai-meta) — Meta 推出的 Llama 模型对话。`免费`
+- [Seb AI](https://sebaioffical.lovable.app) — Free AI chat assistant by Seb AI Inc with free S-series models, image generation and an API — no sign-up needed. `免费`
 
 ## AI 搜索
 
