@@ -43,6 +43,7 @@
 - [OpenAI Platform](https://nav.aijiaming.cn/tool/openai-platform) — OpenAI 官方 API 平台。`付费`
 - [LangSmith](https://nav.aijiaming.cn/tool/langsmith) — LangChain 出品的 LLM 应用监控。`免费+订阅`
 - [百度智能云千帆](https://nav.aijiaming.cn/tool/wenxin-baige) — 百度大模型一站式开发平台。`付费`
+- [9RouterX](https://9routerx.yanstd.dev) — 开源 Go 单二进制自建 LLM 网关，支持 OpenAI/Anthropic/Gemini 协议转换、248 个免费模型聚合、自动故障转移与上下文压缩省 Token（[GitHub](https://github.com/yanstd888/9routerx)）。`免费开源`
 
 ## AI 绘图 / 设计
 
