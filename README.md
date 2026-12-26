@@ -44,6 +44,8 @@
 - [LangSmith](https://nav.aijiaming.cn/tool/langsmith) — LangChain 出品的 LLM 应用监控。`免费+订阅`
 - [百度智能云千帆](https://nav.aijiaming.cn/tool/wenxin-baige) — 百度大模型一站式开发平台。`付费`
 
+- [TokenFind AI算力站](https://tokenfind.cn) — AI API 免费额度与价格对比导航，对比各平台免费额度与 API 价格后直达官网领取，不卖代充。`免费`
+
 ## AI 绘图 / 设计
 
 - [Midjourney](https://nav.aijiaming.cn/tool/midjourney) — AI 绘图标杆，艺术风格细腻。`付费`
@@ -56,6 +58,8 @@
 
 - [Sora](https://nav.aijiaming.cn/tool/sora) — OpenAI 出品的文本到视频模型。`免费+订阅`
 - [腾讯智影](https://nav.aijiaming.cn/tool/tencent-zhiying) — 腾讯出品的 AI 视频创作。`免费+订阅`
+
+- [净影 VidTidy](https://vidtidy.cn) — 在线 AI 视频工具：去字幕、去水印、文案提取与画质修复，另有 API 与远程 MCP 服务。`免费+订阅`
 
 ## AI 语音 / 音乐
 
