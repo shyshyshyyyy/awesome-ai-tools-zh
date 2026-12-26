@@ -75,6 +75,7 @@
 - [Sider](https://nav.aijiaming.cn/tool/sider) — AI 浏览器侧边栏助手。`免费+订阅`
 - [Dust](https://nav.aijiaming.cn/tool/dust) — 企业级 AI 助手与知识库。`免费+订阅`
 - [101.ai](https://nav.aijiaming.cn/tool/ai-101) — AI 应用开发平台。`免费+订阅`
+- [数卡星球](https://shukaplanet.com/) — AI 订阅价格比价与付款排障，汇总 Plus/Claude/Gemini 等市场报价并标注交付方式、质保与更新时间。`免费`
 
 ---
 
